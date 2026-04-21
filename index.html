@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Happy Birthday, My Love</title>
+		<meta
+			name="description"
+			content="A romantic birthday website filled with beautiful photos, sweet messages, and joyful moments." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet" />
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div class="page-shell">
+			<div class="aurora aurora-one"></div>
+			<div class="aurora aurora-two"></div>
+			<div class="grain"></div>
+			<div class="floating-hearts" aria-hidden="true"></div>
+
+			<header class="hero section">
+				<nav class="topbar">
+					<span class="brand">For My Favorite Person Nonye Nwa</span>
+					<span class="badge">Birthday Edition</span>
+				</nav>
+
+				<div class="hero-grid">
+					<div class="hero-copy reveal">
+						<p class="eyebrow">
+							A little corner of the internet made only for you
+						</p>
+						<h1>Happy Birthday, My Love</h1>
+						<p class="lead">
+							Today is about your smile, your warmth, your beauty, your
+							kindness, and the light you carry everywhere you go. You deserve a
+							day as lovely, radiant, and unforgettable as you are.
+						</p>
+
+						<div class="message-rotator" aria-live="polite">
+							<span class="rotator-label">Right now, my heart is saying:</span>
+							<p id="rotating-message">
+								You are the most beautiful part of my world.
+							</p>
+						</div>
+
+						<div class="hero-actions">
+							<a class="button primary" href="#gallery"
+								>See Your Beautiful Moments</a
+							>
+							<a class="button secondary" href="#love-notes"
+								>Read My Love Notes</a
+							>
+							<button
+								class="button secondary surprise-button"
+								id="surprise-trigger"
+								type="button">
+								Tap For A Birthday Surprise
+							</button>
+						</div>
+
+						<p
+							class="surprise-message"
+							id="surprise-message"
+							aria-live="polite"></p>
+					</div>
+
+					<div class="hero-card reveal delay-1">
+						<div class="hero-photo-frame">
+							<img
+								src="pictures/pic3.jpeg"
+								alt="A beautiful portrait of the birthday girl smiling in an elegant outfit." />
+						</div>
+						<div class="hero-card-copy">
+							<p class="mini-label">Birthday wish</p>
+							<p>
+								May this new year of your life bring peace to your heart,
+								strength to your dreams, and joy that follows you everywhere.
+							</p>
+						</div>
+					</div>
+				</div>
+			</header>
+
+			<main>
+				<section class="spotlight section reveal">
+					<div class="section-heading">
+						<p class="eyebrow">Why today feels extra special</p>
+						<h2>Because the world got you</h2>
+					</div>
+
+					<div class="spotlight-grid">
+						<article class="spotlight-card reveal delay-1">
+							<span class="spotlight-number">01</span>
+							<h3>Your smile changes the mood of a room</h3>
+							<p>
+								The kind of smile that makes ordinary moments feel soft, calm,
+								and worth remembering.
+							</p>
+						</article>
+
+						<article class="spotlight-card reveal delay-2">
+							<span class="spotlight-number">02</span>
+							<h3>Your heart is gentle and strong</h3>
+							<p>
+								You care deeply, love honestly, and still carry yourself with
+								remarkable grace.
+							</p>
+						</article>
+
+						<article class="spotlight-card reveal delay-3">
+							<span class="spotlight-number">03</span>
+							<h3>You make love feel easy and real</h3>
+							<p>
+								With you, affection feels natural, peace feels close, and every
+								memory feels brighter.
+							</p>
+						</article>
+					</div>
+				</section>
+
+				<section class="section promise-section reveal">
+					<div class="section-heading narrow">
+						<p class="eyebrow">What I wish for you</p>
+						<h2>A year full of light, laughter, and answered prayers</h2>
+					</div>
+
+					<div class="promise-panel">
+						<p>
+							I hope this birthday opens the door to bigger wins, softer days,
+							deeper peace, and beautiful surprises. I hope your confidence
+							grows even louder, your happiness becomes more consistent, and
+							every dream in your heart begins to feel possible.
+						</p>
+						<p>
+							I hope you never forget how precious you are. Not only today, but
+							every single day after this one.
+						</p>
+					</div>
+				</section>
+
+				<section id="gallery" class="gallery-section section">
+					<div class="section-heading reveal">
+						<p class="eyebrow">A gallery of your glow</p>
+						<h2>Every picture tells the same story: you are stunning</h2>
+					</div>
+
+					<div class="gallery-grid">
+						<button
+							class="gallery-card reveal"
+							type="button"
+							data-image="pictures/WhatsApp Image 2026-04-21 at 03.20.29.jpeg"
+							data-caption="Effortlessly beautiful and glowing with confidence.">
+							<img
+								src="pictures/pic1.jpeg"
+								alt="The birthday girl standing beside a car in a mustard top." />
+							<span>Effortlessly beautiful</span>
+						</button>
+
+						<button
+							class="gallery-card reveal delay-1"
+							type="button"
+							data-image="pictures/WhatsApp Image 2026-04-21 at 03.20.29 (1).jpeg"
+							data-caption="Grace, elegance, and joy in one frame.">
+							<img
+								src="pictures/pic2.jpeg"
+								alt="The birthday girl in a patterned dress, smiling outdoors." />
+							<span>Grace in full bloom</span>
+						</button>
+
+						<button
+							class="gallery-card reveal delay-2"
+							type="button"
+							data-image="pictures/WhatsApp Image 2026-04-21 at 03.20.29 (2).jpeg"
+							data-caption="A calm beauty that shines without trying.">
+							<img
+								src="pictures/pic4.jpeg"
+								alt="The birthday girl in a brown dress on a bright day." />
+							<span>Soft and radiant</span>
+						</button>
+
+						<button
+							class="gallery-card reveal delay-3"
+							type="button"
+							data-image="pictures/WhatsApp Image 2026-04-21 at 03.20.29 (3).jpeg"
+							data-caption="Elegant, classy, and absolutely unforgettable.">
+							<img
+								src="pictures/pic5.jpeg"
+								alt="The birthday girl in a black and white dress posing near a white wall." />
+							<span>Elegant and timeless</span>
+						</button>
+
+						<button
+							class="gallery-card wide reveal delay-2"
+							type="button"
+							data-image="pictures/WhatsApp Image 2026-04-21 at 03.20.29 (4).jpeg"
+							data-caption="A smile this warm deserves a whole celebration.">
+							<img
+								src="pictures/pic3.jpeg"
+								alt="The birthday girl smiling while seated in a floral dress." />
+							<span>The smile I adore</span>
+						</button>
+					</div>
+				</section>
+
+				<section id="love-notes" class="notes-section section">
+					<div class="section-heading reveal">
+						<p class="eyebrow">Words from my heart</p>
+						<h2>Love notes written just for you</h2>
+					</div>
+
+					<div class="notes-grid">
+						<article class="note-card reveal">
+							<p class="note-tag">Love Note 1</p>
+							<p>
+								Loving you feels like finding a home inside another person.
+								Safe, warm, beautiful, and real.
+							</p>
+						</article>
+
+						<article class="note-card reveal delay-1">
+							<p class="note-tag">Love Note 2</p>
+							<p>
+								You are not just pretty to look at. You are lovely to know,
+								comforting to hold onto, and precious to think about.
+							</p>
+						</article>
+
+						<article class="note-card reveal delay-2">
+							<p class="note-tag">Love Note 3</p>
+							<p>
+								If I could wrap today in silk and gold, it still would not match
+								how valuable you are to me.
+							</p>
+						</article>
+
+						<article class="note-card reveal">
+							<p class="note-tag">Love Note 4</p>
+							<p>
+								Every time I see you smile, I remember that some people really
+								are gifts from God.
+							</p>
+						</article>
+
+						<article class="note-card reveal delay-1">
+							<p class="note-tag">Love Note 5</p>
+							<p>
+								Your presence turns simple moments into memories I want to keep
+								forever.
+							</p>
+						</article>
+
+						<article class="note-card reveal delay-2 accent">
+							<p class="note-tag">Birthday Prayer</p>
+							<p>
+								May your heart always know peace, your path always find favor,
+								and your life always make room for joy, love, abundance, and
+								sweet surprises.
+							</p>
+						</article>
+					</div>
+				</section>
+
+				<section class="timeline-section section reveal">
+					<div class="section-heading narrow">
+						<p class="eyebrow">A celebration in three parts</p>
+						<h2>How I see you</h2>
+					</div>
+
+					<div class="timeline">
+						<article class="timeline-item reveal">
+							<span class="timeline-dot"></span>
+							<div>
+								<h3>Beautiful</h3>
+								<p>
+									You carry beauty in your face, your voice, your energy, and
+									even your silence.
+								</p>
+							</div>
+						</article>
+
+						<article class="timeline-item reveal delay-1">
+							<span class="timeline-dot"></span>
+							<div>
+								<h3>Rare</h3>
+								<p>
+									You are the kind of person who is not easy to find and
+									impossible to replace.
+								</p>
+							</div>
+						</article>
+
+						<article class="timeline-item reveal delay-2">
+							<span class="timeline-dot"></span>
+							<div>
+								<h3>Deeply Loved</h3>
+								<p>
+									Today and always, I want you to feel cherished, celebrated,
+									and truly seen.
+								</p>
+							</div>
+						</article>
+					</div>
+				</section>
+
+				<section class="finale section reveal">
+					<div class="finale-card">
+						<p class="eyebrow">One last thing</p>
+						<h2>Happy Birthday, baby.</h2>
+						<p>
+							Thank you for being soft where the world is hard, bright where
+							life feels ordinary, and lovely in ways words can barely explain.
+							I hope you laugh loudly today, feel deeply loved, and step into
+							this new age with confidence and peace.
+						</p>
+						<p class="signature">
+							Forever cheering for you, loving you, and celebrating you.
+						</p>
+					</div>
+				</section>
+			</main>
+		</div>
+
+		<div class="lightbox" id="lightbox" hidden>
+			<button
+				class="lightbox-close"
+				id="lightbox-close"
+				type="button"
+				aria-label="Close photo view">
+				Close
+			</button>
+			<figure class="lightbox-content">
+				<img id="lightbox-image" src="" alt="Expanded portrait view" />
+				<figcaption id="lightbox-caption"></figcaption>
+			</figure>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
